@@ -9,14 +9,14 @@ int decrease(int x, int y) {
 
 int main(void)
 {
-    int a;
-    int b;
+    float a;
+    float b;
 
     printf("Enter the price:");
-    scanf("%d", &a);
+    scanf("%f", &a);
     
     printf("Enter your payment:");
-    scanf("%d", &b);
+    scanf("%f", &b);
     
     if (b >= a) {
         printf("Your change is: %d\n", decrease(b, a));
